@@ -30,24 +30,32 @@
             }
         }
     </script>
+    
+    {{-- CSS TAMBAHAN ADA DI SINI --}}
     <style>
         body {
             font-family: 'Poppins', sans-serif;
             background-color: #FDFBFC;
         }
+
+        /* Sembunyikan scrollbar untuk Chrome, Safari, dan Opera */
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+
+        /* Sembunyikan scrollbar untuk IE, Edge, dan Firefox */
+        .scrollbar-hide {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
     </style>
 </head>
 <body class="text-gray-800">
 
-    {{-- Nanti kita akan buat header terpisah --}}
-    {{-- @include('partials.header') --}}
-
     <main>
+        {{-- Ini akan memuat semua konten dari file home.blade.php --}}
         @yield('content')
     </main>
-
-    {{-- Nanti kita akan buat footer terpisah --}}
-    {{-- @include('partials.footer') --}}
 
 </body>
 </html>

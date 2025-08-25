@@ -310,159 +310,347 @@
 <section class="py-24">
     <div class="container mx-auto px-6">
         <div class="flex gap-16">
-            {{-- Berita Terkini --}}
+
+            {{-- ====================================================== --}}
+            {{-- KOLOM KIRI: Berita dan Prestasi Terkini                --}}
+            {{-- ====================================================== --}}
             <div class="w-2/3">
-                <h2 class="text-3xl font-bold mb-6">Berita dan Prestasi Terkini</h2>
-                <div class="space-y-6">
-                    {{-- Berita Utama --}}
-                    <div class="flex gap-6 items-center">
-                        <img src="https://placehold.co/300x200/CCCCCC/333333?text=SPMB" alt="Berita SPMB" class="rounded-xl w-1/3">
-                        <div class="w-2/3">
-                            <span class="bg-purple-200 text-purple-800 text-xs font-semibold px-2 py-1 rounded">Kegiatan</span>
-                            <h3 class="text-xl font-bold mt-2">Gratis Daftar, Guys! Rebut Kursi Di SPMB Batch Inden 2026/2027 SMK Telkom Sidoarjo, Sekarang! 🔥</h3>
-                            <p class="text-sm text-gray-500 mt-2">Kabar Baik Buat Kamu Yang Punya Mimpi Besar Di Dunia Digital! ...</p>
-                            <a href="#" class="text-brand-red font-semibold mt-3 inline-block">Selengkapnya ></a>
+                <h2 class="text-3xl font-bold mb-1">Berita dan Prestasi Terkini</h2>
+                <div class="w-20 h-1 bg-brand-red mb-6"></div>
+                
+                {{-- Container utama untuk kolom kiri, dengan jarak antar elemen --}}
+                <div class="space-y-8">
+
+                    {{-- KARTU BERITA UTAMA (SPMB) - HORIZONTAL --}}
+                    <div class="flex gap-6 items-start">
+                        <div class="w-1/2 flex-shrink-0">
+                            <img src="{{ asset('images/berita-spmb.png') }}" alt="Berita SPMB" class="rounded-xl w-full h-auto object-cover">
+                        </div>
+                        <div class="w-1/2">
+                            <div class="flex items-center text-xs text-gray-500 mb-2">
+                                <span class="bg-red-100 text-brand-red font-semibold px-2 py-0.5 rounded-md">Kegiatan</span>
+                                <span class="mx-2">|</span>
+                                <span>15 Juli 2025</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-800 leading-snug">Gratis Daftar, Guys! Rebut Kursi Di SPMB Batch Inden 2026/2027 SMK Telkom Sidoarjo, Sekarang! 🔥</h3>
+                            <p class="text-sm text-gray-600 mt-2 line-clamp-3">Kabar Baik Buat Kamu Yang Punya Mimpi Besar Di Dunia Digital! Pendaftaran SPMB Batch Inden Tahun Ajaran 2026/2027 Di SMK Telkom Sidoarjo Resmi DIBUKA! 🎉</p>
+                            <a href="#" class="inline-block mt-3 border border-gray-300 text-gray-700 font-semibold px-4 py-1.5 rounded-full hover:bg-gray-100 transition text-sm">Selengkapnya ></a>
                         </div>
                     </div>
-                    {{-- Berita Lainnya --}}
-                    <div class="grid grid-cols-2 gap-6">
-                        <div><img src="https://placehold.co/300x200/CCCCCC/333333?text=Berita+2" class="rounded-xl mb-2"><h4 class="font-semibold">SKOMDA Hype Start! Bukan Sekadar Kenalan, Ini Awal Perjalanan!</h4></div>
-                        <div><img src="https://placehold.co/300x200/CCCCCC/333333?text=Berita+3" class="rounded-xl mb-2"><h4 class="font-semibold">Buka Rapor, Tutup Semester, Buka Harapan Baru!</h4></div>
-                        <div><img src="https://placehold.co/300x200/CCCCCC/333333?text=Berita+4" class="rounded-xl mb-2"><h4 class="font-semibold">Bukan Sekadar Tahun Baru, Ini Momen Hijrahmu!</h4></div>
-                        <div><img src="https://placehold.co/300x200/CCCCCC/333333?text=Berita+5" class="rounded-xl mb-2"><h4 class="font-semibold">Karakter Tangguh, Jiwa Juara! Ini Dia Penilaian Karakter Ala SKOMDA!</h4></div>
+
+                    {{-- GRID BERITA LAINNYA (2 KOLOM, 3 BARIS) - VERTIKAL --}}
+                    <div class="grid grid-cols-2 gap-6 pt-4">
+                        
+                        {{-- Kartu Berita 1 --}}
+                        <div class="group flex gap-4">
+                            <img src="{{ asset('images/berita-2.png') }}" class="w-28 h-20 object-cover rounded-lg flex-shrink-0">
+                            <div>
+                                <div class="flex items-center text-xs text-gray-500 mb-1">
+                                    <span class="bg-red-100 text-brand-red font-semibold px-2 py-0.5 rounded-md">Kegiatan</span>
+                                </div>
+                                <h4 class="font-bold text-gray-800 text-sm leading-tight group-hover:text-brand-red transition">SKOMDA Hype Start! Bukan Sekadar Kenalan, Ini Awal Perjalanan!</h4>
+                            </div>
+                        </div>
+
+                        {{-- Kartu Berita 2 --}}
+                        <div class="group flex gap-4">
+                            <img src="{{ asset('images/berita-3.png') }}" class="w-28 h-20 object-cover rounded-lg flex-shrink-0">
+                            <div>
+                                <div class="flex items-center text-xs text-gray-500 mb-1">
+                                    <span class="bg-red-100 text-brand-red font-semibold px-2 py-0.5 rounded-md">Kegiatan</span>
+                                </div>
+                                <h4 class="font-bold text-gray-800 text-sm leading-tight group-hover:text-brand-red transition">Buka Rapor, Tutup Semester, Buka Harapan Baru! 📝</h4>
+                            </div>
+                        </div>
+
+                        {{-- Kartu Berita 3 --}}
+                        <div class="group flex gap-4">
+                            <img src="{{ asset('images/berita-4.png') }}" class="w-28 h-20 object-cover rounded-lg flex-shrink-0">
+                            <div>
+                                <div class="flex items-center text-xs text-gray-500 mb-1">
+                                    <span class="bg-red-100 text-brand-red font-semibold px-2 py-0.5 rounded-md">Kegiatan</span>
+                                </div>
+                                <h4 class="font-bold text-gray-800 text-sm leading-tight group-hover:text-brand-red transition">Bukan Sekadar Tahun Baru, Ini Momen Hijrahmu! ✨</h4>
+                            </div>
+                        </div>
+
+                        {{-- Kartu Berita 4 --}}
+                         <div class="group flex gap-4">
+                            <img src="{{ asset('images/berita-5.png') }}" class="w-28 h-20 object-cover rounded-lg flex-shrink-0">
+                            <div>
+                                <div class="flex items-center text-xs text-gray-500 mb-1">
+                                    <span class="bg-red-100 text-brand-red font-semibold px-2 py-0.5 rounded-md">Kegiatan</span>
+                                </div>
+                                <h4 class="font-bold text-gray-800 text-sm leading-tight group-hover:text-brand-red transition">Langit Jadi Saksi, Angkatan V Siap Meraih Mimpi! 🎓</h4>
+                            </div>
+                        </div>
+
+                        {{-- Kartu Berita 5 --}}
+                        <div class="group flex gap-4">
+                            <img src="{{ asset('images/berita-6.png') }}" class="w-28 h-20 object-cover rounded-lg flex-shrink-0">
+                            <div>
+                                <div class="flex items-center text-xs text-gray-500 mb-1">
+                                    <span class="bg-red-100 text-brand-red font-semibold px-2 py-0.5 rounded-md">Kegiatan</span>
+                                </div>
+                                <h4 class="font-bold text-gray-800 text-sm leading-tight group-hover:text-brand-red transition">Jaringan? Aplikasi? UMKM? Semua Tuntas Di Gelar Karya P5! 💡</h4>
+                            </div>
+                        </div>
+
+                        {{-- Kartu Berita 6 --}}
+                        <div class="group flex gap-4">
+                            <img src="{{ asset('images/berita-1.png') }}" class="w-28 h-20 object-cover rounded-lg flex-shrink-0">
+                            <div>
+                                <div class="flex items-center text-xs text-gray-500 mb-1">
+                                    <span class="bg-red-100 text-brand-red font-semibold px-2 py-0.5 rounded-md">Kegiatan</span>
+                                </div>
+                                <h4 class="font-bold text-gray-800 text-sm leading-tight group-hover:text-brand-red transition">Karakter Tangguh, Jiwa Juara! Ini Dia Penilaian Karakter Ala SKOMDA! 🏆</h4>
+                            </div>
+                        </div>
+
                     </div>
                 </div>
             </div>
-            {{-- Berita Terpopuler --}}
+
+            {{-- ====================================================== --}}
+            {{-- KOLOM KANAN: Berita Terpopuler                         --}}
+            {{-- ====================================================== --}}
             <div class="w-1/3">
-                <h2 class="text-3xl font-bold mb-6">Berita Terpopuler</h2>
-                <div class="space-y-4">
-                    <a href="#" class="flex items-start gap-4 p-4 bg-white rounded-xl shadow-sm hover:shadow-lg transition-shadow">
-                        <div class="bg-brand-red text-white font-bold text-2xl w-12 h-12 flex items-center justify-center rounded-lg">1</div>
-                        <p class="font-semibold flex-1">Gratis Daftar, Guys! Rebut Kursi Di SPMB Batch Inden 2026/2027...</p>
+                <h2 class="text-3xl font-bold mb-1">Berita Terpopuler</h2>
+                <div class="w-20 h-1 bg-brand-red mb-6"></div>
+                
+                <div class="space-y-1 bg-gray-50 p-4 rounded-xl">
+                    <a href="#" class="flex items-start gap-4 p-3 bg-white rounded-lg group">
+                        <div class="bg-brand-red text-white font-bold text-xl w-8 h-8 flex items-center justify-center rounded-md flex-shrink-0">1</div>
+                        <p class="font-semibold text-gray-800 group-hover:text-brand-red transition flex-1 text-sm leading-tight">Gratis Daftar, Guys! Rebut Kursi Di SPMB Batch Inden 2026/2027 SMK Telkom Sidoarjo, Sekarang! 🔥</p>
                     </a>
-                    <a href="#" class="flex items-start gap-4 p-4 bg-white rounded-xl shadow-sm hover:shadow-lg transition-shadow">
-                        <div class="bg-brand-red text-white font-bold text-2xl w-12 h-12 flex items-center justify-center rounded-lg">2</div>
-                        <p class="font-semibold flex-1">SKOMDA Hype Start! Bukan Sekadar Kenalan, Ini Awal Perjalanan!</p>
+                    <a href="#" class="flex items-start gap-4 p-3 bg-white rounded-lg group">
+                        <div class="bg-brand-red text-white font-bold text-xl w-8 h-8 flex items-center justify-center rounded-md flex-shrink-0">2</div>
+                        <p class="font-semibold text-gray-800 group-hover:text-brand-red transition flex-1 text-sm leading-tight">SKOMDA Hype Start! Bukan Sekadar Kenalan, Ini Awal Perjalanan!</p>
                     </a>
-                    <a href="#" class="flex items-start gap-4 p-4 bg-white rounded-xl shadow-sm hover:shadow-lg transition-shadow">
-                        <div class="bg-brand-red text-white font-bold text-2xl w-12 h-12 flex items-center justify-center rounded-lg">3</div>
-                        <p class="font-semibold flex-1">Buka Rapor, Tutup Semester, Buka Harapan Baru!</p>
+                    <a href="#" class="flex items-start gap-4 p-3 bg-white rounded-lg group">
+                        <div class="bg-brand-red text-white font-bold text-xl w-8 h-8 flex items-center justify-center rounded-md flex-shrink-0">3</div>
+                        <p class="font-semibold text-gray-800 group-hover:text-brand-red transition flex-1 text-sm leading-tight">Buka Rapor, Tutup Semester, Buka Harapan Baru! 📝</p>
                     </a>
-                    <a href="#" class="flex items-start gap-4 p-4 bg-white rounded-xl shadow-sm hover:shadow-lg transition-shadow">
-                        <div class="bg-brand-red text-white font-bold text-2xl w-12 h-12 flex items-center justify-center rounded-lg">4</div>
-                        <p class="font-semibold flex-1">Bukan Sekadar Tahun Baru, Ini Momen Hijrahmu!</p>
+                    <a href="#" class="flex items-start gap-4 p-3 bg-white rounded-lg group">
+                        <div class="bg-brand-red text-white font-bold text-xl w-8 h-8 flex items-center justify-center rounded-md flex-shrink-0">4</div>
+                        <p class="font-semibold text-gray-800 group-hover:text-brand-red transition flex-1 text-sm leading-tight">Bukan Sekadar Tahun Baru, Ini Momen Hijrahmu! ✨</p>
                     </a>
-                    <a href="#" class="flex items-start gap-4 p-4 bg-white rounded-xl shadow-sm hover:shadow-lg transition-shadow">
-                        <div class="bg-brand-red text-white font-bold text-2xl w-12 h-12 flex items-center justify-center rounded-lg">5</div>
-                        <p class="font-semibold flex-1">Langit Jadi Saksi, Angkatan V Siap Meraih Mimpi!</p>
+                    <a href="#" class="flex items-start gap-4 p-3 bg-white rounded-lg group">
+                        <div class="bg-brand-red text-white font-bold text-xl w-8 h-8 flex items-center justify-center rounded-md flex-shrink-0">5</div>
+                        <p class="font-semibold text-gray-800 group-hover:text-brand-red transition flex-1 text-sm leading-tight">Langit Jadi Saksi, Angkatan V Siap Meraih Mimpi! 🎓</p>
                     </a>
                 </div>
             </div>
         </div>
     </div>
 </section>
-
 {{-- Mitra Perusahaan --}}
-<section class="relative bg-brand-red py-20 text-white mt-10">
-    <div class="container mx-auto px-6 text-center">
-        <h2 class="text-3xl font-bold mb-8">Mitra Perusahaan</h2>
-        <div class="flex justify-around items-center">
-            <img src="https://placehold.co/150x60/FFFFFF/333333?text=Telkomsel" alt="Telkomsel">
-            <img src="https://placehold.co/150x60/FFFFFF/333333?text=Infomedia" alt="Infomedia">
-            <img src="https://placehold.co/150x60/FFFFFF/333333?text=SEVIMA" alt="SEVIMA">
-            <img src="https://placehold.co/150x60/FFFFFF/333333?text=Telkom+University" alt="Telkom University">
-            <img src="https://placehold.co/150x60/FFFFFF/333333?text=Telkom+Indonesia" alt="Telkom Indonesia">
-            <img src="https://placehold.co/150x60/FFFFFF/333333?text=Telkom+Metra" alt="Telkom Metra">
-            <img src="https://placehold.co/150x60/FFFFFF/333333?text=Radnext" alt="Radnext">
+<section class="relative bg-brand-red pt-20 pb-24 text-white mt-10 overflow-hidden">
+    
+    {{-- BACKGROUND BERGELOMBANG (WAVY) --}}
+    <div class="absolute bottom-0 left-0 w-full z-0">
+        @if(file_exists(public_path('images/mitra-wave.svg')))
+            <img src="{{ asset('images/mitra-wave.svg') }}" alt="" class="w-full h-auto">
+        @endif
+    </div>
+
+    {{-- KONTEN UTAMA --}}
+    <div class="container mx-auto px-6 text-center relative z-10">
+        <h2 class="text-3xl font-bold">Mitra Perusahaan</h2>
+        <div class="w-24 h-0.5 bg-white/50 mx-auto mt-2 mb-10"></div>
+
+        {{-- SCROLLABLE LOGO CONTAINER --}}
+        <div class="flex items-center gap-8 overflow-x-auto pb-4 -mx-6 px-6 scrollbar-hide">
+            
+            {{-- KARTU LOGO SEKARANG TIDAK ADA PADDING (p-0) --}}
+            {{-- Ukuran kartu sedikit disesuaikan untuk rasio aspek logo --}}
+            
+            <div class="flex-shrink-0 bg-white rounded-2xl w-56 h-24 flex items-center justify-center overflow-hidden">
+                <img src="{{ asset('images/telkomsel.png') }}" alt="Telkomsel" class="w-full h-full object-contain p-4">
+            </div>
+
+            <div class="flex-shrink-0 bg-white rounded-2xl w-56 h-24 flex items-center justify-center overflow-hidden">
+                <img src="{{ asset('images/infomedia.png') }}" alt="Infomedia" class="w-full h-full object-contain p-4">
+            </div>
+
+            <div class="flex-shrink-0 bg-white rounded-2xl w-56 h-24 flex items-center justify-center overflow-hidden">
+                <img src="{{ asset('images/sevima.png') }}" alt="SEVIMA" class="w-full h-full object-contain p-6">
+            </div>
+
+            <div class="flex-shrink-0 bg-white rounded-2xl w-56 h-24 flex items-center justify-center overflow-hidden">
+                <img src="{{ asset('images/telkom-univ.png') }}" alt="Telkom University" class="w-full h-full object-contain p-4">
+            </div>
+
+            <div class="flex-shrink-0 bg-white rounded-2xl w-56 h-24 flex items-center justify-center overflow-hidden">
+                <img src="{{ asset('images/telkom-Indo.png') }}" alt="Telkom Indonesia" class="w-full h-full object-contain p-4">
+            </div>
+
+            <div class="flex-shrink-0 bg-white rounded-2xl w-56 h-24 flex items-center justify-center overflow-hidden">
+                <img src="{{ asset('images/telkom-metra.png') }}" alt="Telkom Metra" class="w-full h-full object-contain p-5">
+            </div>
+            
+            <div class="flex-shrink-0 bg-white rounded-2xl w-56 h-24 flex items-center justify-center overflow-hidden">
+                <img src="{{ asset('images/radnext.png') }}" alt="Radnext" class="w-full h-full object-contain p-5">
+            </div>
+
         </div>
     </div>
-</section>
-
 {{-- Cerita Sukses Alumni --}}
-<section class="py-24">
+<section class="py-24 bg-brand-softbg">
     <div class="container mx-auto px-6 text-center">
-        <h2 class="text-3xl font-bold mb-10">Cerita Sukses Alumni</h2>
-        <div class="flex gap-8 text-left">
-            <div class="w-1/2 bg-white rounded-3xl p-8 flex gap-6 shadow-lg">
-                <img src="https://placehold.co/150x200/CCCCCC/FFFFFF?text=Foto+Alumni+1" class="w-1/4 object-cover rounded-2xl">
-                <div class="flex-1">
-                    <h3 class="text-xl font-bold">Raden Tri Cahyo B. | TJAT</h3>
-                    <p class="text-sm text-gray-500">Bekerja Di PT.Sinergi Informasi Pratama Jaya</p>
-                    <p class="mt-4 text-gray-700 relative pl-6">
-                        <span class="text-3xl text-brand-red absolute -top-2 left-0">“</span>
-                        Saya Senang Karena Dengan Status Fresh Graduate Saya Bisa Bekerja Untuk Perusahaan Di Bidang Yang Sesuai Dengan Basic Skill Saya...
-                    </p>
+        <h2 class="text-3xl font-bold text-brand-red mb-1">Cerita Sukses Alumni</h2>
+        <div class="w-24 h-1 bg-brand-red/50 mx-auto mb-12"></div>
+        
+        <div class="flex justify-center gap-8 text-left">
+            
+            {{-- KARTU ALUMNI 1: RADEN --}}
+            <div class="max-w-xl w-full bg-brand-red text-white rounded-3xl shadow-lg relative flex items-center min-h-[280px]">
+                {{-- GAMBAR ALUMNI (Absolute, melayang di kiri) --}}
+                <div class="w-2/5 flex-shrink-0 self-stretch">
+                    {{-- POSISI DIUBAH: DARI 'top-1/2 -translate-y-1/2' MENJADI 'bottom-0' --}}
+                    {{-- UKURAN DIUBAH: DARI h-[110%] MENJADI h-full --}}
+                    <img src="{{ asset('images/siswa-raden.png') }}" alt="Foto Raden Tri Cahyo B." 
+                         class="absolute bottom-0 -left-4 h-full w-auto object-cover z-10">
+                </div>
+
+                {{-- Area Teks --}}
+                <div class="w-3/5 pl-4 pr-6 py-6 flex flex-col self-stretch">
+                    <h3 class="text-lg font-bold">Raden Tri Cahyo B. | TJAT</h3>
+                    <p class="text-xs text-white/80 mt-1">Bekerja Di PT.Sinergi Informasi Pratama Jaya</p>
+                    
+                    <div class="mt-4 text-sm leading-relaxed flex-grow">
+                        <span class="text-3xl text-white/50 absolute -mt-2">“</span>
+                        <p class="pl-5">
+                            Saya Senang Karena Dengan Status Fresh Graduate Saya Bisa Bekerja Untuk Perusahaan Di Bidang Yang Sesuai Dengan Basic Skill Saya...
+                        </p>
+                    </div>
+                    
+                    <div class="grid grid-cols-9 gap-1.5 mt-4 self-end">
+                         @for ($i = 0; $i < 18; $i++)
+                            <div class="w-2 h-2 bg-white/50 rounded-full"></div>
+                        @endfor
+                    </div>
                 </div>
             </div>
-            <div class="w-1/2 bg-white rounded-3xl p-8 flex gap-6 shadow-lg">
-                <img src="https://placehold.co/150x200/CCCCCC/FFFFFF?text=Foto+Alumni+2" class="w-1/4 object-cover rounded-2xl">
-                <div class="flex-1">
-                    <h3 class="text-xl font-bold">Mohammad Daffa Rizky | TJAT</h3>
-                    <p class="text-sm text-gray-500">Bekerja Di PT.SEVIMA Surabaya Dan Melanjutkan Di Binus University Malang (Beasiswa)</p>
-                     <p class="mt-4 text-gray-700 relative pl-6">
-                        <span class="text-3xl text-brand-red absolute -top-2 left-0">“</span>
-                       Saya Senang Karena Dengan Status Fresh Graduate Saya Bisa Bekerja Untuk Perusahaan Di Bidang Yang Sesuai Dengan Basic Skill Saya...
-                    </p>
+
+            {{-- KARTU ALUMNI 2: DAFFA --}}
+            <div class="max-w-xl w-full bg-brand-red text-white rounded-3xl shadow-lg relative flex items-center min-h-[280px]">
+                {{-- GAMBAR ALUMNI (Absolute, melayang di kiri) --}}
+                <div class="w-2/5 flex-shrink-0 self-stretch">
+                    {{-- POSISI DIUBAH: DARI 'top-1/2 -translate-y-1/2' MENJADI 'bottom-0' --}}
+                    {{-- UKURAN DIUBAH: DARI h-[110%] MENJADI h-full --}}
+                    <img src="{{ asset('images/siswa-daffa.png') }}" alt="Foto Mohammad Daffa Rizky" 
+                         class="absolute bottom-0 -left-4 h-full w-auto object-cover z-10">
+                </div>
+
+                {{-- Area Teks --}}
+                <div class="w-3/5 pl-4 pr-6 py-6 flex flex-col self-stretch">
+                    <h3 class="text-lg font-bold">Mohammad Daffa Rizky | TJAT</h3>
+                    <p class="text-xs text-white/80 mt-1">Bekerja Di PT.SEVIMA Surabaya Dan Melanjutkan Di Binus University Malang (Beasiswa)</p>
+                    
+                    <div class="mt-4 text-sm leading-relaxed flex-grow">
+                        <span class="text-3xl text-white/50 absolute -mt-2">“</span>
+                        <p class="pl-5">
+                           Saya Senang Karena Dengan Status Fresh Graduate Saya Bisa Bekerja Untuk Perusahaan Di Bidang Yang Sesuai Dengan Basic Skill Saya...
+                        </p>
+                    </div>
+
+                     <div class="grid grid-cols-9 gap-1.5 mt-4 self-end">
+                         @for ($i = 0; $i < 18; $i++)
+                            <div class="w-2 h-2 bg-white/50 rounded-full"></div>
+                        @endfor
+                    </div>
                 </div>
             </div>
+
         </div>
     </div>
 </section>
-
 {{-- Pendaftaran CTA --}}
-<section class="py-16">
+{{-- SECTION INI SEKARANG MEMILIKI BACKGROUND-NYA SENDIRI --}}
+<section class="py-16 bg-brand-softbg">
     <div class="container mx-auto px-6">
-        <div class="bg-brand-red text-white p-12 rounded-3xl flex items-center gap-12">
-            <div class="w-1/3">
-                <img src="https://placehold.co/400x500/EEEEEE/333333?text=Foto+Siswi+3" alt="Siswi daftar" class="rounded-2xl">
+        <div class="bg-brand-red text-white py-8 px-10 rounded-3xl flex items-center gap-8 relative overflow-hidden">
+            
+            {{-- Elemen Dekoratif --}}
+            <div class="absolute -bottom-16 -right-16 w-64 h-64 bg-white/10 rounded-full z-0"></div>
+            <div class="absolute -bottom-24 -right-8 w-64 h-64 bg-white/5 rounded-full z-0"></div>
+            <div class="absolute top-8 left-8 grid grid-cols-6 gap-1.5 z-10">
+                @for ($i = 0; $i < 18; $i++)
+                    <div class="w-2 h-2 bg-white/50 rounded-full"></div>
+                @endfor
             </div>
-            <div class="w-2/3">
-                 <h2 class="text-4xl font-bold leading-snug">Daftarkan diri Anda sekarang juga di PPDB SMK Telkom Sidoarjo.</h2>
+            
+            {{-- KOLOM FOTO --}}
+            <div class="w-5/12 relative z-10">
+                <img src="{{ asset('images/siswi3.png') }}" alt="Siswi mendaftar di SMK Telkom Sidoarjo" class="rounded-2xl w-full">
+            </div>
+            
+            {{-- KOLOM TEKS --}}
+            <div class="w-7/12 relative z-10">
+                 <h2 class="text-4xl font-bold leading-tight">Daftarkan diri Anda sekarang juga di PPDB SMK Telkom Sidoarjo.</h2>
                  <p class="mt-4 mb-8 text-lg">Mari bergabung bersama SMK Telkom Sidoarjo dan wujudkan masa depan gemilang dengan pendidikan berkualitas nan membanggakan.</p>
                  <a href="#" class="border-2 border-white text-white font-semibold px-8 py-3 rounded-full text-lg hover:bg-white hover:text-brand-red transition-colors">Daftar Sekarang!</a>
             </div>
         </div>
     </div>
 </section>
-
 {{-- Footer --}}
-<footer class="pt-24 pb-8 relative">
-    <div class="absolute top-0 left-0 w-full h-24 bg-brand-red transform -skew-y-2"></div>
-    <div class="container mx-auto px-6 grid grid-cols-4 gap-8 relative z-10">
-        <div class="col-span-1">
-            <img src="https://placehold.co/150x150/EEEEEE/333333?text=Logo+Footer" class="mb-4">
-            <p class="text-sm text-gray-600">Alamat:<br>Jl. Raya Pecantingan Sekardangan, Kabupaten Sidoarjo, Jawa Timur</p>
-        </div>
-        <div>
-            <h4 class="font-bold text-lg mb-4 text-brand-red">Menu Utama</h4>
-            <ul class="space-y-2 text-gray-700">
-                <li><a href="#" class="hover:text-brand-red">Beranda</a></li>
-                <li><a href="#" class="hover:text-brand-red">Tentang Kami</a></li>
-                <li><a href="#" class="hover:text-brand-red">Informasi</a></li>
-                <li><a href="#" class="hover:text-brand-red">PPDB</a></li>
-            </ul>
-        </div>
-        <div>
-            <h4 class="font-bold text-lg mb-4 text-brand-red">Aplikasi Siswa</h4>
-            <ul class="space-y-2 text-gray-700">
-                <li><a href="#" class="hover:text-brand-red">Mylms</a></li>
-                <li><a href="#" class="hover:text-brand-red">Siakad</a></li>
-                <li><a href="#" class="hover:text-brand-red">E-Library</a></li>
-            </ul>
-        </div>
-        <div>
-            <h4 class="font-bold text-lg mb-4 text-brand-red">Hubungi Kami</h4>
-            <ul class="space-y-2 text-gray-700">
-                <li><a href="#" class="hover:text-brand-red">FAQ</a></li>
-                <li><a href="#" class="hover:text-brand-red">Kontak Pertanyaan</a></li>
-                <li><a href="#" class="hover:text-brand-red">Pusat Bantuan</a></li>
-            </ul>
+<footer class="relative mt-20">
+    <div class="relative z-10">
+        <div class="container mx-auto px-6">
+            <div class="bg-white p-12 rounded-3xl shadow-lg">
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                    <div class="col-span-1 space-y-4">
+                        <img src="{{ asset('images/logo.png') }}" alt="Logo Footer" class="h-24">
+                        <p class="text-sm text-gray-700"><strong class="text-brand-red">Alamat:</strong><br>Jl. Raya Pecantingan Sekardangan, Kabupaten Sidoarjo, Jawa Timur</p>
+                    </div>
+                    <div class="md:col-start-2 col-span-1">
+                        <h4 class="font-bold text-lg mb-4 text-brand-red inline-block border-b-2 border-brand-red/30 pb-1">Menu Utama</h4>
+                        <ul class="space-y-2 text-sm text-gray-700">
+                            <li><a href="#" class="hover:text-brand-red">Beranda</a></li>
+                            <li><a href="#" class="hover:text-brand-red">Tentang Kami</a></li>
+                            <li><a href="#" class="hover:text-brand-red">Informasi</a></li>
+                            <li><a href="#" class="hover:text-brand-red">PPDB</a></li>
+                        </ul>
+                        <div class="mt-8">
+                            <h4 class="font-bold text-lg mb-3 text-brand-red inline-block border-b-2 border-brand-red/30 pb-1">Sosial Media</h4>
+                            <div class="flex items-center gap-3">
+                                <a href="#" class="w-10 h-10 bg-brand-red rounded-lg flex items-center justify-center text-white hover:opacity-80 transition">IG</a>
+                                <a href="#" class="w-10 h-10 bg-brand-red rounded-lg flex items-center justify-center text-white hover:opacity-80 transition">WA</a>
+                                <a href="#" class="w-10 h-10 bg-brand-red rounded-lg flex items-center justify-center text-white hover:opacity-80 transition">EM</a>
+                                <a href="#" class="w-10 h-10 bg-brand-red rounded-lg flex items-center justify-center text-white hover:opacity-80 transition">YT</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-lg mb-4 text-brand-red inline-block border-b-2 border-brand-red/30 pb-1">Aplikasi Siswa</h4>
+                        <ul class="space-y-2 text-sm text-gray-700">
+                            <li><a href="#" class="hover:text-brand-red">Mylms</a></li>
+                            <li><a href="#" class="hover:text-brand-red">Siakad</a></li>
+                            <li><a href="#" class="hover:text-brand-red">E-Library</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-lg mb-4 text-brand-red inline-block border-b-2 border-brand-red/30 pb-1">Hubungi Kami</h4>
+                        <ul class="space-y-2 text-sm text-gray-700">
+                            <li><a href="#" class="hover:text-brand-red">FAQ</a></li>
+                            <li><a href="#" class="hover:text-brand-red">Kontak Pertanyaan</a></li>
+                            <li><a href="#" class="hover:text-brand-red">Pusat Bantuan</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
-    <div class="container mx-auto px-6 text-center text-gray-500 text-sm mt-12 border-t pt-6">
-        © 2025 SMK Telkom Sidoarjo. Developed by Team Unauthorized.
+    <div class="relative -mt-24 z-0">
+        @if(file_exists(public_path('images/footer-wave-copyright.svg')))
+             <img src="{{ asset('images/footer-wave-copyright.svg') }}" class="w-full h-auto" alt="">
+        @else
+             <div class="bg-brand-red pt-32 pb-8 text-center text-sm text-white/80">
+                © 2025 SMK Telkom Sidoarjo. Developed by Team Unauthorized.
+            </div>
+        @endif
     </div>
 </footer>
-
 @endsection
